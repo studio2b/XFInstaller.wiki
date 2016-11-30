@@ -58,8 +58,24 @@ $xfGit->pull([String $to])
 ```
 pull() method pulls directories and files from git repository.
 
+###String $to
+$to is a path which repository will be copied.
+Absolute path or relative path is OK.
+```php
+$to = $_SERVER['DOCUMENT_ROOT']."/installer";
+```
+
 ##XFGit::push()
 ```php
-XFGit::push(String $version, String $summary, String $description[, String $from])
-$xfGit->push(String $version, String $summary, String $description[, String $from])
+XFGit::push(String $version, String $summary[, String $description, String $from])
+$xfGit->push(String $version, String $summary[, String $description, String $from])
+```
+
+###String $version
+###String $summary
+###String $description
+###String $from
+$from is a path of local.
+```php
+$from = $_SERVER['DOCUMENT_ROOT']."/installer";
 ```
