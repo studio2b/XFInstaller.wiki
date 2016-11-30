@@ -20,20 +20,20 @@ $config->user->email = "youremail@address.com";
 ##XFGit::version()
 ```php
 XFGit::version()
-XFGit->version()
+$xfGit->version()
 ```
 version() method returns Version Information of git client.
 
 ##XFGit::help()
 ```php
 XFGit::help()
-XFGit->help()
+$xfGit->help()
 ```
 
 ##XFGit::gitClone()
 ```php
 XFGit::gitClone([String $from, String $to])
-XFGit->gitClone([String $from, String $to])
+$xfGit->gitClone([String $from, String $to])
 ```
 gitClone() method clones git repository to local.
 You can designate a path to clone it.
@@ -54,12 +54,12 @@ $to = $_SERVER['DOCUMENT_ROOT']."/installer";
 ##XFGit::pull()
 ```php
 XFGit::pull([String $to])
-XFGit->pull([String $to])
+$xfGit->pull([String $to])
 ```
 pull() method pulls directories and files from git repository.
 
 ##XFGit::push()
 ```php
 XFGit::push(String $version, String $summary, String $description[, String $from])
-XFGit->push(String $version, String $summary, String $description[, String $from])
+$xfGit->push(String $version, String $summary, String $description[, String $from])
 ```
