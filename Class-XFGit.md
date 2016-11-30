@@ -3,13 +3,13 @@ XFGit is a class to run git commands easier.
 
 ##XFGit(Object $config)
 ##Object $config
-'''php
+```php
 $config->repo
 $config->user->id
 $config->user->password
 $config->user->name
 $config->user->email
-'''
+```
 
 ##XFGit::version()
 XFGit::version()
