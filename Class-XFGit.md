@@ -1,5 +1,6 @@
 #XFGit
 XFGit is a class to run git commands easier.
+This class requires XFShell Class.
 
 ##XFGit()
 Usages
