@@ -1,5 +1,6 @@
 #XFInstaller
 Installing PHP files through git.
+This class requires XFGit Class.
 
 ##new XFInstaller()
 ```php
