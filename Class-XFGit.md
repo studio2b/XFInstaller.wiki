@@ -1,14 +1,20 @@
 #XFGit
 XFGit is a class to run git commands easier.
 
-##XFGit(Object $config)
-##Object $config
+##XFGit()
 ```php
-$config->repo
-$config->user->id
-$config->user->password
-$config->user->name
-$config->user->email
+Usages
+$git = new XFGit(Object $config);
+```
+##Object $config
+Usages
+```php
+$config = new stdClass();
+$config->repo = "https://github.com/studio2b/XFInstaller.git";
+$config->user->id = "YourGithubId";
+$config->user->password = "YourGithubPassword";
+$config->user->name = "YourName";
+$config->user->email = "youremail@address.com";
 ```
 
 ##XFGit::version()
